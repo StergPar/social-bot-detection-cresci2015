@@ -22,4 +22,8 @@ Profile-based metadata and content-based NLP pipelines for detecting automated a
 
 ## Dataset and Limitations
 
-Download `cresci-2015.csv.zip` from the Bot Repository and place it in Google Drive at `/content/drive/MyDrive/cresci2015/` before running the Colab scripts. Metrics reflect within-dataset evaluation on 2012–2013 data (predominantly Italian tweets) without cross-dataset testing, follower graph topology, or joint score fusion.
+The raw dataset is not included in this repository due to GitHub file size limits. Download **Cresci-2015** directly from the Bot Repository:
+
+* [Download `cresci-2015.csv.tar.gz`](https://botometer.osome.iu.edu/bot-repository/datasets/cresci-2015/cresci-2015.csv.tar.gz)
+
+Before running the Colab scripts, upload the archive as `cresci-2015.csv.zip` to Google Drive at `/content/drive/MyDrive/cresci2015/`. Metrics reflect within-dataset evaluation on 2012 to 2013 data (predominantly Italian tweets) without cross-dataset testing, follower graph topology, or joint score fusion.
