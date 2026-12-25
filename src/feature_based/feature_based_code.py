@@ -48,7 +48,7 @@ sns.set_theme(style="whitegrid")
 # Configuration and Directory Setup
 # ------------------------------------------------------------------------------
 RANDOM_STATE = 42
-BASE_DIR = Path("/content/drive/MyDrive/cresci2015")
+BASE_DIR = Path("/content/drive/MyDrive")
 DATA_DIR = BASE_DIR / "cresci_extracted"
 MODEL_DIR = BASE_DIR / "cresci_models"
 MODEL_DIR.mkdir(parents=True, exist_ok=True)
